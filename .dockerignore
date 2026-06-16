@@ -1,0 +1,37 @@
+# Virtual envs & caches
+.venv
+venv
+env
+__pycache__
+*.py[cod]
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.coverage
+htmlcov
+*.egg-info
+build
+dist
+
+# Secrets & VCS
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+
+# Dev-only tooling not needed in the runtime image
+evals
+Makefile
+docker-compose.yml
+docker
+.vscode
+.idea
+
+# OS cruft & logs
+.DS_Store
+*.log
+*.swp
+
+# NOTE: README.md and pyproject.toml are intentionally NOT ignored —
+# the hatchling build needs both to install the app.
